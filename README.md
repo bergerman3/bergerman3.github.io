@@ -10,6 +10,8 @@
         <h2>bergergames</h2>
         <a href = "https://bergerman3.github.io/cavesearch.html">Cave Search</a>
         <br><br>
+        <a href = "https://bergerman3.github.io/cavesearch2">Cave Search 2</a>
+        <br><br>
         <a href = "https://bergerman3.github.io/jumper.html">Jumper</a>
         <br><br>
         <a href = "https://bergerman3.github.io/blobgame">Blob Game</a>
